@@ -31,7 +31,7 @@ class TicketController extends Controller
         
         try {
             // Suponiendo que el microservicio en C# corre en el puerto 5000 (o la URL configurada en .env)
-            $csharpServiceUrl = env('CSHARP_SERVICE_URL', 'http://localhost:5000/api/folio');
+            $csharpServiceUrl = env('CSHARP_SERVICE_URL', 'http://localhost:5266/api/folio');
             
             $response = Http::post($csharpServiceUrl, [
                 'estimated_delivery_date' => $request->estimated_delivery_date
@@ -66,7 +66,7 @@ class TicketController extends Controller
         ], 201);
     }
 
-    // 2. EL TÉCNICO ACTUALIZA EL ESTADO, DIAGNÓSTICO, MATERIALES Y COSTOS
+    // 2. EL TECNICO ACTUALIZA EL ESTADO, DIAGNÓSTICO, MATERIALES Y COSTOS
     public function update(Request $request, $id)
     {
         $ticket = Ticket::findOrFail($id);
