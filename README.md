@@ -1,4 +1,4 @@
-# Sistema de Gestión de Reparación de Dis、tivos y Tickets
+# Sistema de Gestión de Reparación de Dispositivos y Tickets
 
 ## Descripción del Proyecto
 Este sistema es una aplicación multi-tecnología orientada a gestionar el flujo de recepción, reparación y seguimiento de dispositivos electrónicos. El proyecto está construido bajo una arquitectura modular y distribuida:
